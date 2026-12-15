@@ -1,4 +1,4 @@
-"""Write one BTC price call for next Friday to entry.txt."""
+"""Write the BTC Friday price call (exact number, one reason) to entry.txt."""
 
 import os
 import sys
